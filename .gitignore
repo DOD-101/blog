@@ -1,0 +1,4 @@
+node_modules/
+.direnv/
+_site/
+result
