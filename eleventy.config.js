@@ -1,5 +1,10 @@
-module.exports = function (eleventyConfig) {
+import { HtmlBasePlugin } from "@11ty/eleventy";
+
+export default function (eleventyConfig) {
+  eleventyConfig.addPlugin(HtmlBasePlugin);
+
   eleventyConfig.addPassthroughCopy("src/style.css");
+  eleventyConfig.addPassthroughCopy("_redirects");
 
   eleventyConfig.addCollection("posts", (collectionApi) => {
     return collectionApi.getFilteredByGlob("src/posts/*.md").reverse();
@@ -11,9 +16,10 @@ module.exports = function (eleventyConfig) {
   });
 
   return {
+    pathPrefix: "/blog/",
     dir: {
       input: "src/",
       output: "_site",
     },
   };
-};
+}

@@ -1,0 +1,12 @@
+// https://developers.cloudflare.com/workers/wrangler/configuration/
+{
+  "name": "dod-101-blog",
+  "compatibility_date": "2026-12-07",
+  "assets": {
+    "directory": "./_site",
+  },
+  "observability": {
+    "enabled": true,
+  },
+  "upload_source_maps": true,
+}
