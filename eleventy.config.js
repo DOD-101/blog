@@ -19,7 +19,7 @@ export default function (eleventyConfig) {
     pathPrefix: "/blog/",
     dir: {
       input: "src/",
-      output: "_site",
+      output: "_site/blog",
     },
   };
 }

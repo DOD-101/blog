@@ -1,6 +1,6 @@
 {
   "scripts": {
-    "build": "eleventy",
+    "build": "eleventy ; cp _redirects ./_site/",
     "dev:serve": "eleventy --serve"
   },
   "type": "module",
