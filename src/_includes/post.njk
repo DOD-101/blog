@@ -1,16 +1,7 @@
-<!DOCTYPE html>
-<html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <title>{{ title }} — {{ site.title }}</title>
-    <link rel="stylesheet" href="/style.css" />
-  </head>
-  <body>
-    {% include "nav.njk" %}
-    <main>
-      <h1>{{ title }}</h1>
-      <p class="subtext">Published: {{ date.toDateString() }}</p>
-      {{ content | safe }}
-    </main>
-  </body>
-</html>
+---
+layout: base.njk
+---
+
+<h1>{{ title }}</h1>
+<p class="subtext">Published: {{ date.toDateString() }}</p>
+{{ content | safe }}

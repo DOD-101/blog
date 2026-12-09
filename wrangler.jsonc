@@ -3,11 +3,11 @@
   "name": "dod-101-blog",
   "compatibility_date": "2026-12-07",
   "assets": {
-    "directory": "./_site"
+    "directory": "./_site",
   },
   "observability": {
-    "enabled": true
+    "enabled": true,
   },
   "upload_source_maps": true,
-  "routes": [{ "pattern": "dod-101.dev", "custom_domain": true }]
+  "routes": [{ "pattern": "dod-101.dev", "custom_domain": true }],
 }

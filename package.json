@@ -1,6 +1,7 @@
 {
   "scripts": {
-    "build": "eleventy ; cp _redirects ./_site/",
+    "build": "eleventy ; cp _redirects src/robots.txt ./_site/",
+    "dev:clean": "rm -r ./_site/",
     "dev:serve": "eleventy --serve"
   },
   "type": "module",

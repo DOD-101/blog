@@ -1,0 +1,5 @@
+User-agent: *
+Disallow:
+
+Sitemap: https://dod-101.dev/blog/sitemap.xml
+

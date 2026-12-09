@@ -2,7 +2,22 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
-    <title>{{ title }} — {{ site.title }}</title>
+    {% set pageTitle = title if title else site.title %}
+    {% set metaDescription = description or "Personal blog site for DOD-101." %}
+    <title>{{ pageTitle }} — {{ site.title }}</title>
+    <meta name="author" content="{{ site.author }}" />
+    <meta name="description" content="{{ metaDescription }}" />
+    <meta name="keywords" content="blog, tech, nix" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="canonical" href="{{ site.url }}{{ page.url | url }}" />
+    <meta
+      property="og:type"
+      content="{{ 'article' if layout == 'post.njk' else 'website' }}"
+    />
+    <meta property="og:title" content="{{ pageTitle }}" />
+    <meta property="og:description" content="{{ metaDescription }}" />
+    <meta property="og:url" content="{{ site.url }}{{ page.url | url }}" />
+    <meta property="og:site_name" content="{{ site.title }}" />
     <link rel="stylesheet" href="/style.css" />
   </head>
   <body>
